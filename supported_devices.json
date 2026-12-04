@@ -738,14 +738,12 @@
     "ETR631-T",
     "ETR635-U"
   ],
-  "TURRIS CZ.NIC": [
-    "MOX",
-    "OMNIA",
-    "SHIELD",
-    "TURRIS"
-  ],
   "CZ.NIC": [
-    "TURRIS"
+    "TURRIS 1.X",
+    "TURRIS MOX",
+    "TURRIS OMNIA",
+    "TURRIS OMNIA NG",
+    "TURRIS SHIELD"
   ],
   "TELCO ELECTRONICS": [
     "T1"
@@ -1795,6 +1793,7 @@
     "ER605",
     "ER706W",
     "EX220",
+    "EX820V",
     "FR205",
     "FR365",
     "ONHUB TGR1900",
@@ -1855,6 +1854,9 @@
     "TL-XDR6088",
     "TL-XTR8488",
     "XX230V"
+  ],
+  "TPLINK": [
+    "ER605"
   ],
   "OPEN-MESH": [
     "MR600"
