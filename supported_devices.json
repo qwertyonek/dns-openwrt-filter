@@ -548,6 +548,9 @@
     "NS-1500N",
     "RA21S"
   ],
+  "PPLINK": [
+    "S21"
+  ],
   "GEHUA": [
     "GHL-R-001"
   ],
@@ -1355,9 +1358,6 @@
     "WAP3205",
     "WSM20",
     "WX5600-T0"
-  ],
-  "PPLINK": [
-    "S21"
   ],
   "FORTINET": [
     "FORTIGATE 30E",
