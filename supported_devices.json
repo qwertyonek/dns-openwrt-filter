@@ -159,7 +159,8 @@
     "AIRFIBER AAP4221ZY"
   ],
   "Z-ROUTER": [
-    "ZR-2660"
+    "ZR-2660",
+    "ZR-2662"
   ],
   "PC ENGINES": [
     "APU1D",
@@ -1751,7 +1752,8 @@
     "WL-WN578A2",
     "WL-WN586X3",
     "WL-WNT100X3",
-    "WN531AX2"
+    "WN531AX2",
+    "WS-WN552K1-C"
   ],
   "TP-LINK": [
     "ARCHER A5",
@@ -1760,6 +1762,7 @@
     "ARCHER A9",
     "ARCHER AX21",
     "ARCHER AX23",
+    "ARCHER AX23V",
     "ARCHER C1200",
     "ARCHER C2 AC750",
     "ARCHER C2 AC900",
@@ -1862,9 +1865,6 @@
     "TL-XDR6088",
     "TL-XTR8488",
     "XX230V"
-  ],
-  "TPLINK": [
-    "ER605"
   ],
   "OPEN-MESH": [
     "MR600"
