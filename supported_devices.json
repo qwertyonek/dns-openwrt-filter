@@ -529,6 +529,7 @@
   ],
   "RUIJIE": [
     "RG-EW1200G PRO",
+    "RG-EW1300G",
     "RG-EW3200GX PRO",
     "RG-X60 PRO"
   ],
@@ -548,9 +549,6 @@
     "NS-1500",
     "NS-1500N",
     "RA21S"
-  ],
-  "PPLINK": [
-    "S21"
   ],
   "GEHUA": [
     "GHL-R-001"
@@ -851,6 +849,7 @@
     "RT-AC66U",
     "RT-AC68U",
     "RT-AC85P",
+    "RT-AC85U",
     "RT-AC87U",
     "RT-AC88U",
     "RT-ACRH12",
@@ -1742,6 +1741,7 @@
     "WL-WN530HG4",
     "WL-WN531A3 (QUANTUM D4)",
     "WL-WN531A6 (QUANTUM D6)",
+    "WL-WN531AX2",
     "WL-WN531G3",
     "WL-WN531G3-A2",
     "WL-WN532N2",
@@ -1752,7 +1752,6 @@
     "WL-WN578A2",
     "WL-WN586X3",
     "WL-WNT100X3",
-    "WN531AX2",
     "WS-WN552K1-C"
   ],
   "TP-LINK": [
@@ -2027,6 +2026,7 @@
     "HYRAX PCP-100"
   ],
   "ELECOM": [
+    "WMC-C2533GST",
     "WMC-M1267GST2",
     "WMC-S1267GS2",
     "WMC-X1800GST",
@@ -2221,6 +2221,7 @@
     "D240"
   ],
   "ADTRAN": [
+    "841-T6",
     "SDG-8612"
   ],
   "ASKEY": [
